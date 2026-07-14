@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Past Pixels : Gaming window</title>
+    <link rel="icon" href="../assets/iconfolder/favicon-32x32.png">
+    <link rel="stylesheet" href="../css/chapter3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_back" />
+    <link href="https://fonts.googleapis.com/css2?family=Sansita+Swashed:wght@300..900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container"> 
+        <div class="scrollable">
+            <span class="material-symbols-outlined" id="arrow_back">arrow_back</span>
+            <img src="../assets/background/class6_44.png" alt="4th slide">
+            <img src="../assets/background/class6_33.png" alt="3th slide">
+            <img src="../assets/background/class6_22.png" alt="2th slide">
+            <img src="../assets/background/class6_11.png" alt="1th slide">
+            <div class="audio">
+                <audio class="audio-player" controls>
+                    <source src="../assets/audio/voice3.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio> 
+            </div> 
+            <button id="toggleSpeech">Speak/Pause Text</button>
+        </div>
+        <div class="right-panel">
+
+            <div class="coin-counter-container">
+                <img src="../assets/objects/coincount.png" alt="Coin Icon" class="coins">
+                <span id="coin-count-display">0</span>
+            </div>
+
+            <div class="gaming_image">
+                <img src="../assets/tilemap/harapan.png" alt="gaming image">
+
+                <div class="hearts">
+                    <img src="../assets/objects/life.png" alt="Heart 1" class="heart">
+                    <img src="../assets/objects/life.png" alt="Heart 2" class="heart">
+                    <img src="../assets/objects/life.png" alt="Heart 3" class="heart">
+                </div>
+
+                <div class="king1" data-step="0">
+                    <img src="../assets/character sprite/c1.png" alt="king golu">
+                </div>
+                
+                <div class="coin" id="coin1" style="top: 70%; left: 80%;"></div>
+                <div class="coin" id="coin2" style="top: 56%; left: 70%;"></div>
+                <div class="coin" id="coin3" style="top: 52%; left: 60%;"></div>
+                <div class="coin" id="coin4" style="top: 51%; left: 50%;"></div>
+                <div class="coin" id="coin5" style="top: 52%; left: 38%;"></div>
+                <div class="coin" id="coin6" style="top: 35%; left: 38%;"></div>
+                <div class="coin" id="coin7" style="top: 17%; left: 38%;"></div>
+                <div class="coin" id="coin8" style="top: 2%; left: 38%;"></div>
+
+            </div>
+
+            <button id="openPopup" aria-label="Open YouTube Video"style='background-color:#40d033;';>Play Video</button>
+
+            <div id="videoModal" class="modal" aria-hidden="true">
+                <div class="modal-content">
+                    <button class="close" aria-label="Close">×</button>
+                    <iframe id="videoFrame" 
+                        width="560" height="315"
+                        src="" 
+                        frameborder="0" allowfullscreen title="YouTube Video"></iframe>
+                </div>
+            </div>
+
+            <div class="question_box">
+                <h2>1.What does BC stand for in the historical timeline?</h2>
+                <input type="text" class="answer-input" placeholder="Type your answer here...">
+                <button class="submit-btn">Submit</button>
+            </div>
+
+        </div>  
+    </div>
+    <div id="congrats-modal" class="modal">
+        <div class="modal-content">
+            <h1>Congratulations!</h1>
+            <p>You collected all the coins! 🎉</p>
+            <button id="close-modal-btn">Play Again</button>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById("arrow_back").addEventListener("click", function() {
+            window.history.back();
+        });
+    </script>
+    <script src="../JS/chapter3.js"></script>
+</body>
+</html>

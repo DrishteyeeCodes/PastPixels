@@ -1,0 +1,234 @@
+body {
+    margin: 0;
+    background: url('../assets/background/chapback.png') no-repeat center center;
+    background-size: cover; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* Main container */
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* Game Container */
+.game-container {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* India Map */
+.map-image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Character Styling */
+#character {
+    position: absolute;
+    top: 50%;  /* Initial position */
+    left: 50%;  /* Initial position */
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    transform: translate(-50%, -50%);
+}
+
+/* Tree Positioning */
+#tree1 {
+    position: absolute;
+    top: 170px; /* Set specific top position */
+    left: 350px; /* Set specific left position */
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+#tree2 {
+    position: absolute;
+    top: 100px; /* Set specific top position */
+    left: 150px; /* Set specific left position */
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+#tree3 {
+    position: absolute;
+    top: 100px; /* Set specific top position */
+    left: 300px; /* Set specific left position */
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+#tree4 {
+    position: absolute;
+    top: 220px; /* Set specific top position */
+    left: 450px; /* Set specific left position */
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+#tree5 {
+    position: absolute;
+    top: 200px; /* Set specific top position */
+    left: 200px; /* Set specific left position */
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.arrow_back {
+    position: absolute; 
+    top: 10px;
+    left: 10px; 
+}
+
+.arrow_back i {
+    font-size: 24px;
+    color: white;
+    cursor: pointer; 
+}
+
+.arrow_back i:hover {
+    font-size: 30px; 
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8); /* Start slightly smaller */
+    background-color: darkslategray;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    opacity: 0; /* Initially transparent */
+    transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out; /* Smooth transition for opacity and scale */
+}
+
+.popup.show {
+    opacity: 1; /* Fade in */
+    transform: translate(-50%, -50%) scale(1); /* Back to normal size */
+}
+
+
+.popup-content {
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: center;
+    color: white;
+}
+
+.close-popup-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color:antiquewhite;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.close-popup-btn:hover {
+    background-color:rgb(61, 131, 96);
+}
+
+
+/* Question Box */
+.question-box {
+    width: 90%;
+    max-width: 900px;
+    padding: 20px;
+    background-color: darkslategrey;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+}
+
+.answer-input {
+    width: 60%;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+.submit-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+/* #playButton {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    top:50%;
+    left:10%;
+  } */
+  #playButton {
+    background-color: #5E4B3E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    height: 65px;
+    width: 65px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 13px;
+    position: absolute; 
+    text-align: center;
+    top: 39%; 
+    left: 8.5%;
+    box-shadow: 2px 2px 3px black;
+}
+
+  
+  #playButton:hover {
+    background-color: #5E4B3E;
+    box-shadow: 0px 0px 0px black;
+  }
+
+.vchar{
+ background: none;
+ position: absolute;
+ top:50%;
+ left:1%;
+}
+/*#arrow_back{
+    position: fixed;
+}*/

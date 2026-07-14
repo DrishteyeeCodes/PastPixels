@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tile-Based Game</title>
+    <link rel="stylesheet" href="../css/chapter2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div class="arrow_back" id="arrow_back">
+        <i class="fa-solid fa-arrow-left"></i>
+    </div>
+    <div id="container">
+        <!-- Game Container -->
+        <div class="game-container">
+            <img src="../assets/background/chapb2.jpg" alt="India Map" class="map-image">
+            <img src="../assets/character sprite/c1.png" alt="Character" id="character">
+            <img src="../assets/objects/t1.png" alt="tree" id="tree1">
+             <img src="../assets/objects/t2.png" alt="tree" id="tree2">
+            <img src="../assets/objects/t5.png" alt="tree" id="tree3">
+            <img src="../assets/objects/t4.png" alt="tree" id="tree4">
+            <img src="../assets/objects/t3.png" alt="tree" id="tree5">
+        </div>
+
+        <!-- Question Box -->
+        <div class="question-box">
+            <h2>1. When did the East India Company come to India?</h2>
+            <input type="text" class="answer-input" placeholder="Type your answer here...">
+            <button class="submit-btn">Submit</button>
+        </div>
+    </div>
+    <div id="popup" class="popup">
+        <div id="popup-content" class="popup-content"></div>
+        <button id="close-popup" class="close-popup-btn">Close</button>
+    </div>
+    <audio id="audio">
+        <source src="../assets/audio/voice2nd.mp3" type="audio/mpeg">
+    </audio>
+      <button id="playButton">Play Audio</button>
+      <img src="../assets/character sprite/c8.png" alt="character" class="vchar">
+    <script>
+        document.getElementById("arrow_back").addEventListener("click", function() {
+            window.history.back();
+        });
+    </script>
+    <script src="../JS/chapter2.js"></script>
+</body>
+</html>

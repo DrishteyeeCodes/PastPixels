@@ -1,0 +1,613 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: dimgrey;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eceff1; 
+}
+
+.container {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    gap: 5px;
+}
+
+.scrollable {
+    display: flex;
+    flex-direction: column-reverse; /* Top-to-bottom flow */
+    width: 50%;
+    height: 100%;
+    background-color: burlywood;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    position: relative; /* Ensure absolute positioning works inside */
+    padding-bottom: 50px; /* Prevent overlap with the audio bar */
+}
+
+.audio {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #f8f6f6; /* Ensure visibility */
+    box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.audio-player {
+    display: block;
+    width: 100%;
+    background-color: #585555; /* Ensure visibility */
+}
+
+.scrollable img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    position: relative;
+    z-index: 1;
+}
+
+
+.scrollable img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    z-index: 1; /* Lower z-index keeps images in the background */
+    position: relative; /* Adjust if needed */
+}
+
+/* #readText {
+    margin-top: 20px;
+    font-size: 1.5em;
+    color: #333;
+} */
+
+
+.right-panel {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px; 
+}
+
+.gaming_image {
+    position: relative;
+    width: 100%; 
+    height: 100%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+        
+.gaming_image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 10px;
+    display: block;
+}
+        
+.right-panel {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+@keyframes rotateCoin {
+    0% {
+        transform: rotateY(0deg);
+    }
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+.coin {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-image: url('../assets/objects/coin.png');
+    background-size: cover;
+    border-radius: 50%;
+    z-index: 5;
+    animation: rotateCoin 3s linear infinite;
+}
+
+#coin1 {
+    top: 80%; 
+    left: 50%;
+}
+
+#coin2 {
+    top: 66%; 
+    left: 50%;
+}
+
+#coin3 {
+    top: 65%; 
+    left: 60%;
+}
+
+#coin4 {
+    top: 65%; 
+    left: 70%;
+}
+
+#coin5 {
+    top: 65%; 
+    left: 80%;
+}
+
+#coin6 {
+    top: 65%; 
+    left: 88%;
+}
+
+#coin7 {
+    top: 65%; 
+    left: 96%;
+}
+
+#coin8 {
+    top: 55%; 
+    left: 96%;
+}
+
+#coin9 {
+    top: 45%; 
+    left: 96%;
+}
+
+#coin10 {
+    top: 35%; 
+    left: 94%;
+}
+
+#coin11 {
+    top: 35%; 
+    left: 86%;
+}
+
+#coin12 {
+    top: 35%; 
+    left: 77%;
+}
+
+#coin13 {
+    top: 35%; 
+    left: 67%;
+}
+
+#coin14 {
+    top: 35%; 
+    left: 57%;
+}
+
+#coin15 {
+    top: 35%; 
+    left: 47%;
+}
+
+#coin16 {
+    top: 35%; 
+    left: 37%;
+}
+
+#coin17 {
+    top: 35%; 
+    left: 27%;
+}
+
+.question_box {
+    height: 30%;
+    background-color: darkslategrey;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px; 
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    margin-top: 0; /
+}
+
+
+.question_box h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 15px;
+    background-color:darkslategrey;
+}
+
+
+.answer-input {
+    width: 80%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    margin-bottom: 10px;
+    background-color: darkgrey;
+}
+
+
+.submit-btn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #388E3C;
+    transform: scale(1.05);
+}
+.scrollable .material-symbols-outlined{
+    position: fixed;
+    top: 15px; 
+    left: 15px; 
+    font-size: 24px;
+    font-weight: 100;
+    color: rgb(249, 249, 249);background: none; 
+    z-index:10;
+    cursor: pointer; 
+}
+
+.scrollable .material-symbols-outlined:hover{
+font-size: 34px;
+}
+
+
+.scrollable .content_box {
+        font-family: "Sour Gummy", serif;
+        position: absolute;
+        top: 45px;
+        left: 15px;
+        height: auto;
+        width: 300px; 
+        max-width: 90%;
+        padding: 10px; 
+        background-color: rgba(255, 255, 255, 0.2); 
+        color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid black;
+        border-radius: 15px;
+        word-wrap: break-word; /* Ensures long words break and wrap */
+        overflow: hidden; /* Ensure no overflow of content */
+        z-index: 50;
+}
+    
+    .scrollable .content_box2 {
+        position: absolute;
+        font-family: "Sour Gummy", serif;
+        top: 180px;
+        left: 300px;
+        height: auto; 
+        width: 300px; 
+        max-width: 90%; 
+        padding: 10px; 
+        background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent background */
+        color: black; 
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid black;
+        border-radius: 15px;
+        word-wrap: break-word; /* Ensures long words break and wrap */
+        overflow: hidden; /* Ensure no overflow of content */
+        z-index: 50;
+    }
+    .scrollable .content_box3 {
+        position: absolute;
+        font-family: "Sour Gummy", serif;
+        top: 335px;
+        left: 425px;
+        height: auto;
+        width: 185px;
+        max-width: 90%;
+        padding: 10px; 
+        background-color: rgba(255, 255, 255, 0.2); 
+        color: black;
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid black;
+        border-radius: 25px;
+        word-wrap: break-word; /* Ensures long words break and wrap */
+        overflow: hidden; /* Ensure no overflow of content */
+        z-index: 50;
+    }
+    
+    .scrollable .king {
+        position: absolute;
+        top: 78%;
+        left: 28%; 
+        transform: translate(-50%, -50%); 
+        z-index: 10; 
+        background: none; 
+    }
+    
+    .scrollable .king img {
+        width: 100px; 
+        height: auto; 
+        background: none;
+
+    }
+
+    
+    @keyframes moveHands {
+        0%, 100% {
+            transform: rotate(0deg); 
+        }
+        50% {
+            transform: rotate(10deg); 
+        }
+    }
+    
+    .right-panel .gaming_image .king1 {
+        position: absolute;
+        top: 85%;
+        left: 48%;
+        z-index: 10;
+        animation:  moveHands 3s ease-in-out infinite; 
+        background:none;
+    }
+    
+    .right-panel .gaming_image .king1 img {
+        width: 50px;
+        height: auto;
+        background: none;
+    }
+    
+.king1 {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    transition: top 0.5s ease, left 0.5s ease;
+}
+
+.hearts {
+    position: absolute;
+    top: 10px; 
+    left: 10px; 
+    display: flex;
+    gap: 5px; 
+    z-index: 10; 
+    background: none;
+}
+
+.heart {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    border-radius: 50%; 
+    background: none;
+}
+
+
+.coin-counter-container {
+    position: absolute;
+    top: 10px;
+    right: 10px; 
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+    z-index: 20;
+    border-radius:50%;
+}
+
+#coin-count-display {
+    color: white; 
+    font-size: 18px; 
+    background-color:darkgreen; 
+    padding: 5px; 
+    border-radius: 5px; 
+}
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent black background */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: transparent; /* Remove greyish background entirely */
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: none; /* Remove box-shadow for a cleaner transparent look */
+    animation: popUp 0.5s ease;
+}
+
+.modal-content h1 {
+    background: none;
+    font-size: 2rem;
+    color: white; /* Keep the "Congratulations!" text white */
+  /* text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);   Add a subtle shadow for better contrast */
+}
+
+.modal-content p {
+    background: none;
+    font-size: 1.2rem;
+    color: white; /* Make "You collected all the coins" text white */
+    margin: 10px 0;
+    /* text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);  Add text-shadow for readability */ 
+}
+
+.modal-content button {
+    padding: 10px 20px;
+    background-color: #4CAF50; /* Keep the button green */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.modal-content button:hover {
+    background-color: #388E3C; /* Slightly darker green on hover */
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Dark background */
+    opacity: 0; /* Initially hidden */
+    transition: opacity 0.3s ease; /* Fade effect */
+}
+
+.modal.show {
+    display: block;
+    opacity: 1; /* Show with fade */
+}
+
+.modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgb(57, 49, 49);
+    /* padding: 20px; */
+    border-radius: 10px;
+    width: 560px; /* Match the iframe width */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 25px;
+    cursor: pointer;
+    color: black;
+}
+
+iframe {
+    width: 100%;
+    height: 315px;
+}
+
+#openpopup{
+    padding:20px;
+    background-color:#40d033;
+    color:black;
+    font-size:large;
+    font-weight:500;
+}
+
+
+@keyframes popUp {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .scrollable,
+    .right-panel {
+        width: 100%;
+        height: auto;
+    }
+
+    .question_box {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .coin-counter-container {
+        top: 5px;
+        right: 5px;
+    }
+
+    #coin-count-display {
+        font-size: 16px;
+    }
+
+    .submit-btn {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .scrollable img,
+    .gaming_image img {
+        object-fit: contain;
+    }
+
+    .question_box {
+        padding: 5px;
+    }
+
+    #coin-count-display {
+        font-size: 14px;
+    }
+
+    .submit-btn {
+        font-size: 12px;
+        padding: 8px 15px;
+    }
+
+    .hearts {
+        top: 5px;
+        left: 5px;
+    }
+
+    .heart {
+        width: 15px;
+        height: 15px;
+    }
+}
